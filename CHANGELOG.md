@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Build with Go 1.27.4 (the `go` directive and the image's builder stage),
+  fixing standard-library advisories reachable from SGOtel's HTTP server and
+  OTLP exporters: `GO-2026-6859`, `GO-2026-6613` and `GO-2026-6605` in
+  `net/http`; `GO-2026-6617`, `GO-2026-6612`, `GO-2026-6611`, `GO-2026-6610`
+  and `GO-2026-6603` in `net/http/internal/http2`; `GO-2026-6809` in
+  `crypto/x509`; `GO-2026-6607` in `crypto/tls`; `GO-2026-6608` in
+  `mime/multipart`; `GO-2026-6600` and `GO-2026-6599` in `html/template`.
+- Upgrade `golang.org/x/net` to v0.63.0, fixing the HTTP/2 advisories above
+  where they also appear in the external module.
+- Upgrade the OpenTelemetry Go SDK to v1.47.0 (logs SDK v0.22.0 to v1.47.0),
+  fixing `GO-2026-6974` in `go.opentelemetry.io/otel/sdk`, `sdk/log` and
+  `trace`.
+- Move the runtime image to `alpine:3.25.0`.
+
+### Changed
+
+- Bump OTLP log exporters to v0.23.0, gRPC genproto, `golang.org/x/sys` and
+  `golang.org/x/text`, and the pinned GitHub Actions.
+
 ## [0.0.7] - 2026-09-16
 
 ### Security
