@@ -15,7 +15,7 @@ LDFLAGS=-ldflags "-X main.version=$(VERSION)"
 # govulncheck looks cheap at 7, but it pulls golang.org/x/tools, which pulls
 # goldmark, which had an open XSS advisory: it failed the Snyk gate on a
 # markdown renderer that no SGOtel build has ever contained.
-GOLANGCI_LINT_VERSION?=v2.13.2
+GOLANGCI_LINT_VERSION?=v2.15.0
 GOVULNCHECK_VERSION?=v1.8.0
 GOLANGCI_LINT=go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@$(GOLANGCI_LINT_VERSION)
 GOVULNCHECK=go run golang.org/x/vuln/cmd/govulncheck@$(GOVULNCHECK_VERSION)
