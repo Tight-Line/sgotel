@@ -1,0 +1,19 @@
+Makefile
+  s_196219f1fb7921::t_03503ea2b396aa 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "dec3832e0693bdab13370fb7a1e028a99510b1ef",
+  "prompts": {},
+  "sessions": {
+    "s_196219f1fb7921": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "63553ccd-beb4-4c7d-8661-a94976f0a8e6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nick Marden <nmarden@avvo.com>"
+    }
+  }
+}
