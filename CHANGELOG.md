@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.8] - 2026-12-07
+
 ### Security
 
 - Build with Go 1.27.4 (the `go` directive and the image's builder stage),

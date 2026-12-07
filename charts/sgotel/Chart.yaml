@@ -2,8 +2,8 @@ apiVersion: v2
 name: sgotel
 description: SendGrid Event Webhook to OpenTelemetry publisher
 type: application
-version: 0.0.7
-appVersion: "0.0.7"
+version: 0.0.8
+appVersion: "0.0.8"
 icon: https://raw.githubusercontent.com/Tight-Line/sgotel/main/charts/sgotel/icon.png
 keywords:
   - sendgrid
