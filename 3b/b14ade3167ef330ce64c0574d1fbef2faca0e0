@@ -1,0 +1,21 @@
+go.mod
+  s_196219f1fb7921::t_2b286b69defb9a 3,28-30
+go.sum
+  s_196219f1fb7921::t_4cd9d2b09cfa02 52-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "3bb14ade3167ef330ce64c0574d1fbef2faca0e0",
+  "prompts": {},
+  "sessions": {
+    "s_196219f1fb7921": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "63553ccd-beb4-4c7d-8661-a94976f0a8e6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nick Marden <nmarden@avvo.com>"
+    }
+  }
+}
