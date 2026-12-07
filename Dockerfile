@@ -1,5 +1,5 @@
 # Build stage
-FROM golang:1.27.1-alpine AS builder
+FROM golang:1.27.4-alpine AS builder
 
 WORKDIR /app
 
@@ -19,7 +19,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
     -o sgotel ./cmd/sgotel
 
 # Runtime stage
-FROM alpine:3.24.1
+FROM alpine:3.25.0
 
 LABEL org.opencontainers.image.source=https://github.com/Tight-Line/sgotel
 
